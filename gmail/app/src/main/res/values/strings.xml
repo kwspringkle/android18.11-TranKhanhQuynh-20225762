@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Mail App</string>
+    <string name="sample_initial">E</string>
+    <string name="sample_sender">Sender Name</string>
+    <string name="sample_time">12:34 PM</string>
+    <string name="sample_subject">Email subject</string>
+    <string name="sample_preview">Email preview content...</string>
+</resources>
